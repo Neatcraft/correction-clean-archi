@@ -1,4 +1,6 @@
-package fr.neatcraft.library;
+package fr.neatcraft.library.domain;
+
+import fr.neatcraft.library.outbounding.BookRepository;
 
 public class BookService {
     private final BookRepository bookRepository;
@@ -7,7 +9,7 @@ public class BookService {
         this.bookRepository = bookRepository;
     }
 
-    public void register(BookEntity book) {
+    public void register(Book book) {
         this.bookRepository.insert(book);
     }
 }
