@@ -5,6 +5,6 @@ import fr.neatcraft.library.domain.BookState;
 
 public class BookEntityBuilder {
     public static BookEntity generate(BookState bookState) {
-        return new BookEntity(bookState.getTitle());
+        return new BookEntity(bookState.getReference(), bookState.getTitle());
     }
 }
